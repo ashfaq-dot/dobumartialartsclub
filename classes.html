@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classes & Timetable - DoBu Martial Arts</title>
+    <link rel="icon" href="images/titlelogo.png" type="image/x-icon" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body class="classpage">
+    <!-- Header -->
+    <header class="header">
+      <div class="top-contact">
+        <div class="contact-info">
+          <span><i class="fas fa-phone"></i> +44 123 456 7890</span>
+          <span><i class="fas fa-envelope"></i> Info@dobumartialarts.com</span>
+          <span><i class="fas fa-map-marker-alt"></i> London, UK</span>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <div class="logo">
+          <a href="index.html">
+            <img src="images/Untitled design.png" alt="DoBu Martial Arts" />
+          </a>
+        </div>
+        <button
+          class="mobile-navigation"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+        <ul id="primary-navigation" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="classes.html" class="active">Classes & Timetable</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="instructors.html">Instructor</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="sign-in-container">
+          <a href="signinpage.html" class="btn sign-in">Sign In</a>
+        </div>
+      </nav>
+    </header>
+
+    <!----Hero Section---->
+    <section class="hero classes-hero">
+      <div class="hero-content">
+        <h1>Class & Timetable</h1>
+        <h2>
+          Discover our comprehensive martial arts program designed for all skill
+          levels
+        </h2>
+      </div>
+      <div class="classes-image">
+        <!---Diagonal line placeholder--->
+      </div>
+    </section>
+
+    <!-----Martial Arts We Offer Section---->
+    <section class="classes-section">
+      <div id="classes" class="container">
+        <h2 class="section-title">Martial Arts We Offer</h2>
+        <p class="section-subtitle">
+          Explore our diverse range of martial arts disciplines, each with its
+          unique philosophy and techniques
+        </p>
+
+        <div class="classes-grid">
+          <div class="class-card">
+            <div class="class-header">
+              <h3>Judo</h3>
+              <span class="level-tag">All Levels</span>
+            </div>
+            <p class="class-description">
+              The gentle way - learn throws, grappling, and ground techniques
+            </p>
+            <div class="class-details">
+              <span><i class="fas fa-clock"></i> 60 minutes</span><br />
+              <span><i class="fas fa-users"></i> Max 20 students</span>
+            </div>
+          </div>
+
+          <div class="class-card">
+            <div class="class-header">
+              <h3>Karate</h3>
+              <span class="level-tag">All Levels</span>
+            </div>
+            <p class="class-description">
+              Traditional striking art focusing on forms, kumite, and
+              self-discipline
+            </p>
+            <div class="class-details">
+              <span><i class="fas fa-clock"></i> 60 minutes</span><br />
+              <span><i class="fas fa-users"></i> Max 25 students</span>
+            </div>
+          </div>
+
+          <div class="class-card">
+            <div class="class-header">
+              <h3>Ji-jitsu</h3>
+              <span class="level-tag">All Levels</span>
+            </div>
+            <p class="class-description">
+              Brazilian ground fighting and submission techniques
+            </p>
+            <div class="class-details">
+              <span><i class="fas fa-clock"></i> 75 minutes</span><br />
+              <span><i class="fas fa-users"></i> Max 16 students</span>
+            </div>
+          </div>
+
+          <div class="class-card">
+            <div class="class-header">
+              <h3>Muay Thai</h3>
+              <span class="level-tag">All Levels</span>
+            </div>
+            <p class="class-description">
+              The art of eight limbs - striking with fists, elbows, knees, and
+              shins
+            </p>
+            <div class="class-details">
+              <span><i class="fas fa-clock"></i> 60 minutes</span><br />
+              <span><i class="fas fa-users"></i> Max 20 students</span>
+            </div>
+          </div>
+
+          <div class="class-card">
+            <div class="class-header">
+              <h3>Kid's Classes</h3>
+              <span class="level-tag">Beginner to Intermediate</span>
+            </div>
+            <p class="class-description">
+              Age-appropriate martial arts training for children 5-12 years old
+            </p>
+            <div class="class-details">
+              <span><i class="fas fa-clock"></i> 45 minutes</span><br />
+              <span><i class="fas fa-users"></i> Max 15 students</span>
+            </div>
+          </div>
+
+          <div class="class-card">
+            <div class="class-header">
+              <h3>Fitness Training</h3>
+              <span class="level-tag">All Levels</span>
+            </div>
+            <p class="class-description">
+              Martial arts-inspired conditioning and strength training
+            </p>
+            <div class="class-details">
+              <span><i class="fas fa-clock"></i> 45 minutes</span><br />
+              <span><i class="fas fa-users"></i> Max 30 students</span>
+            </div>
+          </div>
+
+          <div class="class-card self-defence">
+            <div class="class-header">
+              <h3>Self - Defence</h3>
+              <span class="level-tag">Beginner Friendly</span>
+            </div>
+            <p class="class-description">
+              Practical techniques for personal protection and awareness
+            </p>
+            <div class="class-details">
+              <span><i class="fas fa-clock"></i> 60 minutes</span><br />
+              <span><i class="fas fa-users"></i> Max 20 students</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Weekly Timetable Section -->
+    <section class="timetable-section">
+      <div class="container">
+        <h2 id="WeeklyTimetable" class="section-title">Weekly Timetable</h2>
+        <p class="section-subtitle">
+          Plan your training with our comprehensive weekly schedule
+        </p>
+
+        <div id="hovertable" class="timetable-container">
+          <table class="timetable">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+                <th>Saturday</th>
+                <th>Sunday</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>6:00 - 7:30</td>
+                <td>Jiu-jitsu</td>
+                <td>Karate</td>
+                <td>Judo</td>
+                <td>Jiu-jitsu</td>
+                <td>Muay Thai</td>
+                <td>--</td>
+                <td>--</td>
+              </tr>
+              <tr>
+                <td>8:00 - 10:00</td>
+                <td>Private tuition</td>
+                <td>Private tuition</td>
+                <td>Private tuition</td>
+                <td>Private tuition</td>
+                <td>Private tuition</td>
+                <td>Private tuition</td>
+                <td>Private tuition</td>
+              </tr>
+              <tr>
+                <td>10:30 - 12:00</td>
+                <td>Open mat/ personal practise</td>
+                <td>Open mat/ personal practise</td>
+                <td>Open mat/ personal practise</td>
+                <td>Open mat/ personal practise</td>
+                <td>Open mat/ personal practise</td>
+                <td>Judo</td>
+                <td>Karate</td>
+              </tr>
+              <tr>
+                <td>13:00 - 14:30</td>
+                <td>Private tuition</td>
+                <td>Private tuition</td>
+                <td>Private tuition</td>
+                <td>Private tuition</td>
+                <td>Private tuition</td>
+                <td>Karate</td>
+                <td>Judo</td>
+              </tr>
+              <tr>
+                <td>15:00 - 17:00</td>
+                <td>Kids jiu-jitsu</td>
+                <td>Kids judo</td>
+                <td>Kids karate</td>
+                <td>Kids jiu-jitsu</td>
+                <td>Kids judo</td>
+                <td>Muay Thai</td>
+                <td>Jiu-jitsu</td>
+              </tr>
+              <tr>
+                <td>17:30 - 19:00</td>
+                <td>Open mat/ personal practise</td>
+                <td>Open mat/ personal practise</td>
+                <td>Open mat/ personal practise</td>
+                <td>Open mat/ personal practise</td>
+                <td>Open mat/ personal practise</td>
+                <td>--</td>
+                <td>--</td>
+              </tr>
+              <tr>
+                <td>19:00 - 21:00</td>
+                <td>Private tuition</td>
+                <td>Private tuition</td>
+                <td>Private tuition</td>
+                <td>Private tuition</td>
+                <td>Private tuition</td>
+                <td>--</td>
+                <td>--</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Class Information Section -->
+    <section class="class-info-section">
+      <div class="container">
+        <h2 class="section-title">Class Information</h2>
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>Private Tuition</h3>
+            <p>
+              One-on-one training tailored to individual goals and skill
+              development
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>Open mat</h3>
+            <p>
+              Unstructured practise time for students to drill techniques or
+              spar with peers
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>Personal Practice</h3>
+            <p>
+              Independent training session to refine techniques or fitness at
+              your own pace
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-column">
+          <h3>DoBu Martial Arts</h3>
+          <h4>Quick Access</h4>
+          <p>
+            Transform your body and mind through the ancient arts of martial
+            arts training.
+          </p>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="instructors.html">Instructors</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Classes</h4>
+          <ul>
+            <li>Judo</li>
+            <li>Karate</li>
+            <li>Jiu-jitsu</li>
+            <li>Muay Thai</li>
+            <li>Kid's Classes</li>
+            <li>Self - defence</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Contact Info</h4>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+44 123 456 7890</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>infor@dobumartialarts.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>123 Martial Arts Way London, UK SW1A 1AA</span>
+          </div>
+          <div class="social-links">
+            <a
+              href="https://instagram.com/dobu_martial_arts"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fab fa-instagram"></i>
+              <span>@dobu_martial_arts</span>
+            </a>
+            <a
+              href="https://facebook.com/dobumartialarts"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fab fa-facebook"></i>
+              <span>/dobumartialarts</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 DoBu Martial Arts. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="Java Script/home.js"></script>
+    <script src="Java Script/tablehover.js"></script>
+    <script src="Java Script/imagesliders.js"></script>
+  </body>
+</html>

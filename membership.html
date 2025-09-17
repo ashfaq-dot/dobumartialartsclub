@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Membership & Pricing - DoBu Martial Arts</title>
+    <link rel="icon" href="images/titlelogo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <style>
+      /* Ensure anchor links styled as buttons maintain exact same appearance */
+      .membership-card .btn.primary,
+      .tuition-card .btn.primary,
+      .course-card .btn.secondary,
+      .cta-button .btn.primary {
+        display: inline-block;
+        text-align: center;
+        text-decoration: none;
+        cursor: pointer;
+        box-sizing: border-box;
+      }
+
+      .membership-card .btn {
+        width: 100%;
+      }
+
+      .tuition-card .btn,
+      .course-card .btn {
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body class="membershippage">
+    <!-- Header -->
+    <header class="header">
+      <div class="top-contact">
+        <div class="contact-info">
+          <span><i class="fas fa-phone"></i> +44 123 456 7890</span>
+          <span><i class="fas fa-envelope"></i> info@dobumartialarts.com</span>
+          <span><i class="fas fa-map-marker-alt"></i> London, UK</span>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <div class="logo">
+          <a href="index.html">
+            <img src="images/Untitled design.png" alt="DoBu Martial Arts" />
+          </a>
+        </div>
+
+        <button
+          class="mobile-navigation"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+        <ul id="primary-navigation" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="classes.html">Classes & Timetable</a></li>
+          <li><a href="membership.html" class="active">Membership</a></li>
+          <li><a href="instructors.html">Instructor</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="sign-in-container">
+          <a href="signinpage.html" class="btn sign-in">Sign In</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero membership-hero">
+      <div class="hero-content">
+        <h1>Membership & Pricing</h1>
+        <h2>Choose the membership that fits your martial arts journey</h2>
+      </div>
+      <div class="membership-image">
+        <!---Diagonal line placeholder--->
+      </div>
+    </section>
+
+    <!-- Membership Options Section -->
+    <section class="membership-section">
+      <div class="container">
+        <h2 id="membership" class="section-title">Membership Options</h2>
+        <p class="section-subtitle">
+          All memberships include access to changing facilities, showers, and
+          basic equipment rental
+        </p>
+
+        <div class="membership-grid">
+          <div class="membership-card">
+            <h3>Basic</h3>
+            <div class="price">$25<span>/per month</span></div>
+            <p class="description">Perfect for beginners getting started</p>
+            <ul class="features">
+              <li><i class="fas fa-check"></i> Access to beginner program</li>
+              <li><i class="fas fa-check"></i> Basic locker facilities</li>
+              <li><i class="fas fa-check"></i> Equipment rental included</li>
+              <li><i class="fas fa-check"></i> Monthly progress assessment</li>
+            </ul>
+            <a href="contact.html" class="btn primary">Choose Plan</a>
+          </div>
+
+          <div class="membership-card popular">
+            <div class="popular-badge">
+              <i class="fas fa-star"></i> Most Popular
+            </div>
+            <h3>Intermediate</h3>
+            <div class="price">$35<span>/per month</span></div>
+            <p class="description">Ideal for regular practitioners</p>
+            <ul class="features">
+              <li><i class="fas fa-check"></i> All martial arts programs</li>
+              <li>
+                <i class="fas fa-check"></i> Gym access during class hours
+              </li>
+              <li><i class="fas fa-check"></i> Equipment rental included</li>
+              <li>
+                <i class="fas fa-check"></i> Bi-weekly progress assessment
+              </li>
+              <li><i class="fas fa-check"></i> Guest pass (1 per month)</li>
+            </ul>
+            <a href="contact.html" class="btn primary">Choose Plan</a>
+          </div>
+
+          <div class="membership-card">
+            <h3>Advanced</h3>
+            <div class="price">$45<span>/per month</span></div>
+            <p class="description">For dedicated martial artists</p>
+            <ul class="features">
+              <li><i class="fas fa-check"></i> 5 Classes per week</li>
+              <li><i class="fas fa-check"></i> Any 2 martial arts programs</li>
+              <li><i class="fas fa-check"></i> Full gym access</li>
+              <li><i class="fas fa-check"></i> Equipment rental included</li>
+              <li><i class="fas fa-check"></i> Weekly progress assessment</li>
+              <li><i class="fas fa-check"></i> Guest passes (2 per month)</li>
+              <li><i class="fas fa-check"></i> Access to beginner program</li>
+              <li><i class="fas fa-check"></i> Sauna & steam room access</li>
+              <li>
+                <i class="fas fa-check"></i> Priority booking for seminars
+              </li>
+            </ul>
+            <a href="contact.html" class="btn primary">Choose Plan</a>
+          </div>
+
+          <div class="membership-card">
+            <h3>Elite</h3>
+            <div class="price">$60<span>/per month</span></div>
+            <p class="description">Premium experience with all benefits</p>
+            <ul class="features">
+              <li><i class="fas fa-check"></i> Unlimited classes</li>
+              <li><i class="fas fa-check"></i> All martial arts programs</li>
+              <li><i class="fas fa-check"></i> 24/7 gym access</li>
+              <li><i class="fas fa-check"></i> Personal equipment storage</li>
+              <li><i class="fas fa-check"></i> Weekly 1-on-1 coaching</li>
+              <li><i class="fas fa-check"></i> Unlimited guest passes</li>
+              <li><i class="fas fa-check"></i> Sauna & steam room access</li>
+              <li>
+                <i class="fas fa-check"></i> Free private tuition (2
+                hours/month)
+              </li>
+              <li><i class="fas fa-check"></i> Competition team eligibility</li>
+              <li><i class="fas fa-check"></i> Nutrition consultation</li>
+            </ul>
+            <a href="contact.html" class="btn primary">Choose Plan</a>
+          </div>
+
+          <div class="membership-card">
+            <h3>Junior</h3>
+            <div class="price">$25<span>/per month</span></div>
+            <p class="description">Special pricing for kids under 16</p>
+            <ul class="features">
+              <li><i class="fas fa-check"></i> 3 kids classes per week</li>
+              <li><i class="fas fa-check"></i> Age-appropriate programs</li>
+              <li><i class="fas fa-check"></i> Equipment rental included</li>
+              <li><i class="fas fa-check"></i> Progress tracking</li>
+              <li><i class="fas fa-check"></i> Birthday party discounts</li>
+            </ul>
+            <a href="contact.html" class="btn primary">Choose Plan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!---Private Tutition Section-->
+    <section class="tuition-section">
+      <div class="container">
+        <h2 class="section-title">Private Tuition</h2>
+        <div class="tuition-grid">
+          <div class="tuition-card">
+            <h3>Individual Session</h3>
+            <div class="price">$15</div>
+            <div class="duration">60 minutes</div>
+            <p class="description">
+              One-on-one instruction tailored to your specific needs
+            </p>
+            <a href="contact.html" on class="btn primary">Book Session</a>
+          </div>
+
+          <div class="tuition-card">
+            <h3>Couple/Partner Session</h3>
+            <div class="price">$15</div>
+            <div class="duration">60 minutes</div>
+            <p class="description">Training session for two people together</p>
+            <a href="contact.html" class="btn primary">Book Session</a>
+          </div>
+
+          <div class="tuition-card">
+            <h3>Small Group (3-5 people)</h3>
+            <div class="price">$35 - $45</div>
+            <div class="duration">60 minutes</div>
+            <p class="description">Semi-private instruction for small groups</p>
+            <a href="contact.html" class="btn primary">Book Session</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!----Speciialist Cources Section-->
+    <section class="courses-section">
+      <div class="container">
+        <h2 class="section-title">Specialist Cources</h2>
+        <div class="courses-grid">
+          <div class="course-card">
+            <h3>Self-Defence Intensive</h3>
+            <span class="price">$120</span>
+            <div class="duration">6 weeks</div>
+            <p class="description">
+              Comprehensive personal safety and self-defence course
+            </p>
+            <a href="contact.html" class="btn secondary"> Enquire Now</a>
+          </div>
+
+          <div class="course-card">
+            <h3>Competition Preparation</h3>
+            <div class="price">$240</div>
+            <div class="duration">8 weeks</div>
+            <p class="description">
+              Intensive training for various types of tournament competition
+            </p>
+            <a href="contact.html" class="btn secondary">Enquire Now</a>
+          </div>
+
+          <div class="course-card">
+            <h3>Women's Self-Defence</h3>
+            <div class="price">$150</div>
+            <div class="duration">6 weeks</div>
+            <p class="description">
+              Specialized course focusing on women's safety
+            </p>
+            <a href="contact.html" class="btn secondary">Enquire Now</a>
+          </div>
+
+          <div class="course-card">
+            <h3>Corporate Team Building</h3>
+            <div class="price">$500</div>
+            <div class="duration">1 day</div>
+            <p class="description">
+              Martial arts-based team building for corporate groups
+            </p>
+            <a href="contact.html" class="btn secondary">Enquire Now</a>
+          </div>
+
+          <div class="course-card">
+            <h3>Fitness Room</h3>
+            <div class="price">$6</div>
+            <div class="duration">per visit</div>
+            <p class="description">
+              Fully equipped space designed for strength, cardio, and functional
+              training
+            </p>
+            <a href="contact.html" class="btn secondary">Enquire Now</a>
+          </div>
+
+          <div class="course-card">
+            <h3>Personal Fitness Training</h3>
+            <div class="price">$35</div>
+            <div class="duration">per hour</div>
+            <p class="description">
+              One-on-one tailored coaching to achieve your health and fitness
+              goals.
+            </p>
+            <a href="contact.html" class="btn secondary">Enquire Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!----Membership Benefits Section--->
+    <section class="benefits-section">
+      <div class="container">
+        <h2 class="section-title">Membership Benefits</h2>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <h3>No Joining Fee</h3>
+            <p>Start your martial arts journey without any upfront costs</p>
+          </div>
+          <div class="benefit-card">
+            <h3>Flexible Contracts</h3>
+            <p>Monthly rolling contracts with no long-term comitment</p>
+          </div>
+          <div class="benefit-card">
+            <h3>Family Discounts</h3>
+            <p>10% discount for families with multiple members</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!----Ready to Get Started Section---->
+    <section class="get-started-section">
+      <div class="container">
+        <h2 class="section-title">Ready to Get Started?</h2>
+        <p class="section-subtitle">
+          Contact us today to discuss your goals and find the perfect membership
+          option for you
+        </p>
+        <div class="cta-button">
+          <a href="contact.html" class="btn primary">Contact Us Today</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-column">
+          <h3>DoBu Martial Arts</h3>
+          <h4>Quick Access</h4>
+          <p>
+            Transform your body and mind through the ancient arts of martial
+            arts training.
+          </p>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="classes.html">Classes & Timetable</a></li>
+            <li><a href="instructors.html">Instructors</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Classes</h4>
+          <ul>
+            <li>Judo</li>
+            <li>Karate</li>
+            <li>Jiu-Jitsu</li>
+            <li>Muay Thai</li>
+            <li>Kid's Classes</li>
+            <li>Self-defence</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Contact Info</h4>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+44 123 456 7890</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>info@dobumartialarts.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>123 Martial Arts Way London, UK SW1A 1AA</span>
+          </div>
+          <div class="social-links">
+            <a
+              href="https://instagram.com/dobu_martial_arts"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fab fa-instagram"></i>
+              <span>@dobu_martial_arts</span>
+            </a>
+            <a
+              href="https://facebook.com/dobumartialarts"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fab fa-facebook"></i>
+              <span>/dobumartialarts</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 DoBu Martial Arts. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="Java Script/home.js"></script>
+    <script src="Java Script/imagesliders.js"></script>
+  </body>
+</html>
